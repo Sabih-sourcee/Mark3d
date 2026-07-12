@@ -1,0 +1,6 @@
+{
+  "name": "Mark3D Industrial",
+  "description": "Precision engineered additive manufacturing solutions and high-performance industrial 3D printing lineup.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
